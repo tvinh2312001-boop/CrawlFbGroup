@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output files
+*.csv
+*.json
+*.txt
+
+# Exclude Playwright Profile Data
+fb_profile/
+
+# VS Code / IDE settings
+.vscode/
